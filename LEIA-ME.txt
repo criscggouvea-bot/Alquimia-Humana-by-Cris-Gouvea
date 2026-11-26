@@ -1,0 +1,4 @@
+PRÉVIA — NÃO PUBLICAR COMO FUNIL ATIVO
+Base: PDF aprovado de 11 páginas. Textos e sequência preservados; adaptação responsiva.
+O botão está desabilitado porque não foi fornecido o URL aprovado nem formulário/backend autorizado. Antes de publicar, substituir o botão por link ao endereço exato ou integrar formulário aprovado, verificar privacidade e testar em produção com autorização.
+O index.html é autossuficiente, sem dependências externas.
